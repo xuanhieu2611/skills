@@ -1,6 +1,6 @@
 # Skills
 
-Skills I use with AI coding agents. They work with Claude Code, Antigravity CLI, Pi, Codex, Cursor, and other agents that support skills.
+A personal collection of skills for AI coding agents. They work with Claude Code, Antigravity CLI, Pi, Codex, Cursor, and other agents that support skills.
 
 | Skill | What it does |
 |---|---|
