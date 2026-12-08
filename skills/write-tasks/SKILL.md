@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Brainstorm with the user until you both agree on what to build. Then write `TASKS.md` at the repository root. Each task in it is implemented later by a fresh agent that has never seen this conversation.
 
-You do not modify code in this skill. You read, investigate, discuss, and write one file: `TASKS.md`.
+You do not modify code in this skill. You read, investigate, and discuss, then write `TASKS.md` and add it to git's local exclude file. Nothing else.
 
 ## Phase 1: Understand and investigate
 
